@@ -15,6 +15,16 @@ A calm, minimal native Android app built with **Kotlin**, **Jetpack Compose**, a
   - Regenerates automatically whenever your weight, body profile, daily goal, or active hours change (while keeping user-added custom alarms intact).
   - Supports notification actions (**Log water**, **Snooze 10m**, **Dismiss**), smart skip (if logged in the last 30 min), optional full-screen ringing alarm mode, boot rescheduling, and test alert/alarm buttons.
 
+## App Releases
+Download the latest installable APK from the [GitHub Releases](https://github.com/eldronnunes/AquaPulse/releases) page (requires **Android 8.0+**).
+
+To publish a new release automatically via GitHub Actions (`.github/workflows/release.yml`):
+```bash
+git tag v1.0.1
+git push origin v1.0.1
+```
+You can also trigger **Android Release** manually from the **Actions** tab with a tag name. Each run executes unit tests, builds the APK, computes its SHA-256 checksum, and attaches both assets to the GitHub Release.
+
 ## Build & Test
 ```bash
 ./gradlew assembleDebug testDebugUnitTest
