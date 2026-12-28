@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle pulse ring -->
+    <path
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#66CAF0F8"
+        android:fillColor="#00000000" />
+    <!-- Water droplet -->
+    <path
+        android:pathData="M54,28 C54,28 33,51.5 33,64.5 C33,76.1 42.4,85.5 54,85.5 C65.6,85.5 75,76.1 75,64.5 C75,51.5 54,28 54,28 Z"
+        android:fillColor="#FFFFFF" />
+    <!-- Inner wave highlight -->
+    <path
+        android:pathData="M39,65 C43,60 49,60 54,65 C59,70 65,70 69,65 C68.5,73.5 62,80 54,80 C46,80 39.5,73.5 39,65 Z"
+        android:fillColor="#48CAE4" />
+    <!-- Specular shine -->
+    <path
+        android:pathData="M45,57 C43.5,59.5 42.5,62 42.3,64.2"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeColor="#90E0EF"
+        android:fillColor="#00000000" />
+</vector>
